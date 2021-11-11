@@ -1,6 +1,6 @@
 Welcome to the r9y.dev wiki!
 
-"Local Development"
+LocalDevelopment
 "Monolith"
 Code Review
 Pre Merge Hooks
