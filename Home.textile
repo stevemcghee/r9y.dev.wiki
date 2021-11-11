@@ -1,7 +1,7 @@
 Welcome to the r9y.dev wiki!
 
-[Local Development]
-[Monolith]
+"Local Development"
+"Monolith"
 Code Review
 Pre Merge Hooks
 Active Passive Clusters
